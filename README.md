@@ -1,2 +1,21 @@
 # Laya-Java-DSA-Journey
-A collection of my Java practice programs, DSA solutions, and mini-projects as I learn and improve my programming skills during my internship. This repository will be updated regularly with the concepts I learn, problems I solve, and projects I build along the way
+
+Hey! Welcome to my Java learning journey.
+
+I'm currently working on improving my programming skills through a Java and Data Structures & Algorithms (DSA) internship. This repository is where I'll be documenting everything I learn, practise and build along the way.
+
+What I'm Learning ???
+
+Core Java and its fundamentals
+
+Object-Oriented Programming (OOP)
+
+Java Collections Framework
+
+Data Structures and Algorithms
+
+Searching and Sorting Algorithms
+
+Recursion and Problem Solving
+
+Time and Space Complexity
