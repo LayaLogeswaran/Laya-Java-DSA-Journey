@@ -1,4 +1,4 @@
-package QUESTIONS;
+package DSA.BIT_QUES;
 
 class missing_no {
     public static void main(String[] args) {

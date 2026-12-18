@@ -1,4 +1,4 @@
-package DSA.QUESTIONS;
+package DSA.BIT_QUES;
 
 public class UniqueElement {
     public static int singleNumber(int[] nums) {

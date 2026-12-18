@@ -1,4 +1,4 @@
-package DSA.QUESTIONS;
+package DSA.BIT_QUES;
 public class SumWithoutPlus {
     public static int getSum(int a, int b) {
         while (b != 0) {

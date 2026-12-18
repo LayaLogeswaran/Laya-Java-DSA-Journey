@@ -1,4 +1,4 @@
-package DSA.QUESTIONS;
+package DSA.BIT_QUES;
 
 public class BitMasking {
     public static void main(String[] args) {
